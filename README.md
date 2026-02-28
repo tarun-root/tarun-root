@@ -260,19 +260,7 @@ timeline
 
 ---
 
-## 📊 GitHub Analytics
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tarun-root&theme=tokyonight" width="49%"/>
-  <img src="https://streak-stats.demolab.com/?user=tarun-root&theme=tokyonight&hide_border=true&background=0d1117&ring=A855F7&fire=A855F7&currStreakLabel=A855F7" width="49%"/>
-</div>
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=tarun-root&theme=tokyonight" width="32%"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tarun-root&theme=tokyonight" width="32%"/>
-</div>
-
-<br/>
+## 📊 GitHub Activity
 
 <!-- Activity Graph -->
 <div align="center">
